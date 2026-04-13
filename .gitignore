@@ -1,0 +1,29 @@
+# Секреты и локальная конфигурация
+.env
+.env.*
+!.env.example
+
+# Telethon (MTProto-сессия)
+*.session
+*.session-journal
+
+# Артефакты скрипта
+progress_*.json
+removed.log
+removed.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
